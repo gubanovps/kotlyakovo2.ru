@@ -1,0 +1,39 @@
+# Python and local tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
+
+# Local configuration, credentials and database files
+.env
+.env.*
+settings.json
+*.pem
+*.key
+*.pfx
+*.p12
+*.sqlite*
+*.db
+*.db-*
+pgsk_data/
+pgsk_venv/
+backups/
+private/
+*.log
+
+# Local documents and archives
+*.xlsx
+*.xls
+*.xlsm
+*.doc
+*.docx
+*.pdf
+*.zip
+!/examples/Тестовая загрузка Excel.xlsx
+!/examples/Тестовая загрузка — изменение задолженности.xlsx
+!/Уведомление-демо.pdf
